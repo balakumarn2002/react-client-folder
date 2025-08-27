@@ -1,0 +1,13 @@
+
+.container {
+  text-align: center;
+  margin-top: 50px;
+  font-family: Arial, sans-serif;
+}
+
+.profile {
+  background-color: #f4f4f4;
+  padding: 20px;
+  border-radius: 10px;
+  display: inline-block;
+}
